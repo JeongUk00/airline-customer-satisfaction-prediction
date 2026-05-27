@@ -1,0 +1,20 @@
+﻿.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.env
+.venv/
+venv/
+
+# Large or local-only artifacts
+*.keras
+*.h5
+*.pkl
+*.joblib
+*.csv
+*.xlsx
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
